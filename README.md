@@ -9,6 +9,7 @@ I enjoy the technical side of security, like investigating suspicious activity a
 - **AWS EC2 Secure Web Server:** hosted a website on Ubuntu and Apache with a custom domain, HTTPS using Certbot and an automated backup script. [Project link](https://github.com/vm553/ict171-cloud-server-project)
 - **Python Banking Application:** built a banking app in Python with eight user stories and full agile documentation.
 - **Job simulations on Forage:** completed programs with Mastercard, Commonwealth Bank and Tata.
+- **Phishing Email Investigation:** analysed a simulated phishing email by checking the sender, SPF/DKIM/DMARC results, link and attachment, then rated the risk and wrote an incident report. https://github.com/vm553/phishing-email-investigation.
 
 ## What I'm working on
 I'm building these projects next and I'll add each one here when it's finished:
