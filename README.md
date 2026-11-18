@@ -13,7 +13,6 @@ I enjoy the technical side of security, like investigating suspicious activity a
 
 ## What I'm working on
 I'm building these projects next and I'll add each one here when it's finished:
-- Phishing email investigation
 - SOC / SIEM lab
 - Vulnerability assessment
 - GRC risk assessment using NIST and/or the Essential Eight
