@@ -12,11 +12,7 @@ I enjoy the technical side of security, like investigating suspicious activity a
 - **Phishing Email Investigation:** analysed a simulated phishing email by checking the sender, SPF/DKIM/DMARC results, link and attachment, then rated the risk and wrote an incident report. https://github.com/vm553/phishing-email-investigation.
 
 ## What I'm working on
-I'm building these projects next and I'll add each one here when it's finished:
-- Vulnerability assessment
-- GRC risk assessment using NIST and/or the Essential Eight
-
-I'm also preparing for Microsoft SC-900, with SC-200 after that.
+I'm  preparing for Microsoft SC-900, with SC-200 after that.
 
 ## How I write my projects
 Every project follows the same structure: Problem, Tools, Action, Findings, Recommendations and Lessons learned. I never upload passwords, keys or private information.
